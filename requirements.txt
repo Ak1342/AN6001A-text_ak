@@ -1,4 +1,3 @@
 gradio
 joblib
-os
 scikit-learn
